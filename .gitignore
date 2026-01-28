@@ -1,0 +1,9 @@
+node_modules
+.expo
+dist
+build
+*.log
+.vscode
+android
+ios
+*.keystore
