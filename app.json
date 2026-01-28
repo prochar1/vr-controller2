@@ -5,12 +5,7 @@
     "platforms": ["android"],
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
+
     "updates": {
       "fallbackToCacheTimeout": 0
     },
@@ -18,6 +13,11 @@
     "ios": {},
     "android": {
       "package": "com.example.vrcontroller"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "77df0e7c-e725-49a1-aba3-791e3fd9374a"
+      }
     }
   }
 }
